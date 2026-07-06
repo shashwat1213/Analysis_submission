@@ -1,0 +1,13 @@
+Direction,total_pnl,avg_pnl,trade_count
+Auto-Deleveraging,57478.46,7184.81,8
+Buy,0.0,0.0,16716
+Close Long,3622929.39,74.43,48678
+Close Short,3709800.1,103.01,36013
+Liquidated Isolated Short,-12752.91,-12752.91,1
+Long > Short,1991.38,34.94,57
+Open Long,0.0,0.0,49895
+Open Short,0.0,0.0,39741
+Sell,2906748.42,146.05,19902
+Settlement,-29.22,-29.22,1
+Short > Long,10793.33,154.19,70
+Spot Dust Conversion,0.0,0.0,142

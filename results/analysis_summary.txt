@@ -1,0 +1,6 @@
+Total trades: 211224
+Win rate: 41.13%
+Total PnL: $10,296,958.94
+Average PnL per trade: $48.75
+Correlation (daily PnL, fear_greed_value): -0.057
+Data files saved to: C:\Users\Mangesh\analysis\results
